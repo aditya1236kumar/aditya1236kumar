@@ -50,7 +50,6 @@ mathematics lessons and six learning games for children.
 
 ## Achievements
 
-- Top 10 among 200+ teams at Innov8 Hackathon
 - Google Cloud Computing Foundations Certificate
 
 ## Let's Connect
